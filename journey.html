@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Safe Journey - SafeHer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h2>🛡 SafeHer</h2>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="contacts.html">Contacts</a>
+    </nav>
+</header>
+
+<section class="dashboard">
+
+```
+<h1>Safe Journey Mode</h1>
+<p>Let your trusted contacts know when you reach safely.</p>
+
+<div class="dashboard-card contact-form">
+
+    <input type="text" id="destination" placeholder="Enter Destination">
+
+    <input type="number" id="duration" placeholder="Journey Duration (Minutes)" min="1">
+
+    <button onclick="startJourney()">Start Journey</button>
+
+    <h2 id="timer">Journey Not Started</h2>
+
+    <button onclick="safeArrival()">I Am Safe</button>
+
+</div>
+```
+
+</section>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
